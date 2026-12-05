@@ -58,7 +58,7 @@ func NewContentProcessor(
 		installedContent: installedContainer.Content,
 		buildType:        buildType,
 		httpClient: &http.Client{
-			Timeout: 15 * time.Second,
+			Timeout: time.Minute,
 		},
 		fm:             fm,
 		installedFiles: make(map[string]bool),
@@ -81,7 +81,7 @@ func NewContentProcessorWithPrefix(
 		installedContent: installedContainer.Content,
 		buildType:        buildType,
 		httpClient: &http.Client{
-			Timeout: 15 * time.Second,
+			Timeout: time.Minute,
 		},
 		fm:             fm,
 		installedFiles: make(map[string]bool),
